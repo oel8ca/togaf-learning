@@ -6,6 +6,8 @@
 
 **Daily tracking:** open [My study calendar](STUDY_CALENDAR.md) in the browser guide. Choose a start date to schedule all 56 daily sessions, filter **Due today / Overdue / To do / Completed**, and check off work either in the calendar or its weekly guide. Move individual due dates as needed. Your calendar is saved in this browser; export a weekly backup for restore or manual transfer to another device.
 
+Each daily task has an **Open:** strip with its own slide, handout, BoK, exercise, and review links. The same links appear in the calendar task cards. You do not need to look up module filenames in a separate library first.
+
 **GitHub Pages:** the publishing workflow is configured for **https://oel8ca.github.io/togaf-learning/**. Follow [Publishing with GitHub Pages](PUBLISHING.md) to enable the repository setting and deploy. Pull requests run validation; pushes to `main` build and deploy the site.
 
 **Browser interface:** open [index.html](index.html) directly in a browser. It includes the weekly routes, resource library, coverage map, Bosch comparisons, exam guidance, and workbook. Checkboxes save on this browser/device when browser storage is available; use **Export progress** for a backup. Reading completion is separate from exam readiness. The Markdown files remain the editable source of truth.

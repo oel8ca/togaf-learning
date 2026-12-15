@@ -57,6 +57,13 @@ After each week, update learner results and errors in the workbook. Change the p
 
 ## Automated checks
 
+### Daily lesson reference-link update
+
+- Added an inline **Open:** reference strip to every daily task across all eight weeks (56 sessions), including slides with PDF page entry points, handouts, BoK contents, individual Learning Studies situations, practice Question/Answer Books, Bosch source pages, templates, and workbook/review guidance as appropriate.
+- Separated checkbox labels from resource links in generated weekly HTML, so resource navigation does not toggle the task. Calendar cards clone the generated reference strip rather than discarding links as plain text.
+- Froze the 56 original daily task IDs in `scripts/daily_task_ids.json`, preserving checkmarks, due-date overrides, completion timestamps, and old backups when lesson wording or links change. The guide checker now requires a reference strip for every daily lesson and verifies those IDs against the preserved mapping.
+- Verification passed: 56 linked daily reference strips in the calendar and weekly lessons; unchanged saved task IDs; 1,214 source/generated reference occurrences checked; 700 deployed local HTML links; JavaScript syntax; full calendar browser regression including reference navigation without toggling checkmarks, persistence, older-backup import, rescheduling, and mobile/print layouts.
+
 ### Dated study calendar update
 
 - Added a default calendar route with start-date scheduling, 56 daily-session positions, to-do/today/overdue/completed filters, week filters, next-unfinished link, completion timestamps, and per-session rescheduling/reset.

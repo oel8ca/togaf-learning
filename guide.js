@@ -13,7 +13,7 @@
     id: task.dataset.task,
     week: Number(task.closest("[data-week]").id.split("-")[1]),
     day: Number(task.dataset.studyDay),
-    text: task.nextElementSibling.textContent,
+    text: task.nextElementSibling.querySelector(".task-description").textContent,
     source: task,
   }));
   const dailyIds = new Set(dailySessions.map((session) => session.id));
@@ -234,6 +234,8 @@
       top.append(label, element("span", "session-due", formatDate(dueDate(session))));
       const content = element("p", "session-description", session.text.replace(/^Day [1-7](?: · [^:]+)?:\s*/, ""));
       card.append(top, content);
+      const references = session.source.nextElementSibling.querySelector(".task-references");
+      if (references) card.append(references.cloneNode(true));
       if (state.tasks[session.id]) {
         const timestamp = state.completedAt[session.id];
         card.append(element("p", "session-completed", timestamp ? `Completed ${new Date(timestamp).toLocaleString()}` : "Completed · date not recorded in the older backup"));

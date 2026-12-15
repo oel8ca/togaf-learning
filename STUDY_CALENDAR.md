@@ -9,6 +9,8 @@
 1. **Set your start date once.** Any weekday works. The program schedules 56 consecutive days: six study sessions and one rest/catch-up day in each week.
 2. **Open this page and check “Due today”.** Use “Overdue” to find missed work. “To do” includes all unfinished sessions, including future and undated work; “Completed” is your done list.
 3. **Open the weekly guide for resources and exercises.** Mark the daily checkbox only after doing the session. A session is the full day's bundle, not automatic completion of every optional checklist or proof of exam readiness.
+
+Every daily session also has an **Open:** reference strip in both calendar and weekly views. Open the linked slides, PDF page, handout, Learning Studies situation, or practice paper directly from there. Answer Books are labeled for use after attempting the questions. Page numbers are PDF page counts; BoK links labeled “contents entry point” open that publication's contents so you can locate the named section without guessing combined-volume page offsets. Selecting a resource link does not check off its session.
 4. **Reschedule when needed.** Change a session's due date in the task list and select “Save date”. Only that session moves. “Use planned date” removes the override. Changing the program start date shifts the underlying 56-day plan but keeps individually moved dates and completed work.
 5. **Use Day 7 for a weekly review.** Review unfinished sessions and your workbook evidence; move work to realistic dates rather than checking it just to clear the list. Day 7 can also be a deliberate rest day.
 6. **Export progress after each week.** Keep the JSON backup somewhere you control. Import it on another device or after browser storage is cleared.

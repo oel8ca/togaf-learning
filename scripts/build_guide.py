@@ -4,10 +4,13 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+# Freeze the original daily IDs: editing lesson text/links must not erase saved progress.
+DAILY_TASK_IDS = json.loads((ROOT / "scripts/daily_task_ids.json").read_text(encoding="utf-8"))
 PAGES = [
     ("STUDY_CALENDAR.md", "calendar", "My study calendar", "Today, to do & completed"),
     ("README.md", "start", "Start here", "Program overview"),
@@ -123,13 +126,18 @@ def render(source: str, route: str) -> str:
             continue
         task = re.match(r"^- \[([ xX])\] (.+)", line)
         if task:
-            digest = hashlib.sha256(task[2].encode()).hexdigest()[:12]
+            day = re.match(r"\*\*Day ([1-7])", task[2]) if not legacy and route.startswith("week-") else None
+            digest = DAILY_TASK_IDS[route][int(day[1]) - 1] if day else hashlib.sha256(task[2].encode()).hexdigest()[:12]
             tasks[digest] = tasks.get(digest, 0) + 1
             task_id = f"{route}-{digest}-{tasks[digest]}"
             checked = " checked" if task[1].lower() == "x" else ""
-            day = re.match(r"\*\*Day ([1-7])", task[2]) if not legacy and route.startswith("week-") else None
             schedule = f' data-study-day="{day[1]}"' if day else ""
-            out.append(f'<label class="task" for="{task_id}"><input type="checkbox" id="{task_id}" data-task="{task_id}"{schedule}{checked}><span>{inline(task[2])}</span></label>')
+            description, _, references = task[2].partition(" **Open:** ")
+            if references:
+                # Links belong in the resource strip, not inside the checkbox label.
+                description = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", description)
+            reference_html = f'<span class="task-references"><strong>Open:</strong> {inline(references)}</span>' if references else ""
+            out.append(f'<div class="task"><input type="checkbox" id="{task_id}" data-task="{task_id}"{schedule}{checked}><div class="task-content"><label class="task-description" for="{task_id}">{inline(description)}</label>{reference_html}</div></div>')
             i += 1
             continue
         bullet = re.match(r"^(?:[-*]|\d+\.)\s+(.+)", line)
