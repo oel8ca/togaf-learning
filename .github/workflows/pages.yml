@@ -33,8 +33,10 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Verify downloaded resource copies
-        run: python3 scripts/download_resources.py --check
+      - name: Restore missing resource copies and verify checksums
+        run: |
+          python3 scripts/test_download_resources.py
+          python3 scripts/download_resources.py --ensure
 
       - name: Build deployment directory
         run: python3 scripts/build_pages.py

@@ -6,7 +6,7 @@
 
 ## Downloaded internet references
 
-These public publisher PDFs were downloaded into `resources/internet/`. The [download manifest](resources/internet-sources.json) records original/resolved URLs, retrieval timestamps, sizes, and SHA-256 checksums. Copies are included in the hosted site. Re-run `python3 scripts/download_resources.py` to refresh them deliberately; deployment verifies the saved copies without downloading again.
+These public publisher PDFs were downloaded into `resources/internet/`. The [download manifest](resources/internet-sources.json) records original/resolved URLs, retrieval timestamps, sizes, and SHA-256 checksums. Copies are included in the hosted site. Re-run `python3 scripts/download_resources.py` to refresh them deliberately. Deployment uses `--ensure` to reuse verified copies and restore missing files only if the publisher download matches the recorded checksum; `--check` verifies existing files offline.
 
 | Reference | Local copy | Publisher original |
 | --- | --- | --- |

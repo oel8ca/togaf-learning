@@ -10,11 +10,11 @@ The workflow in `.github/workflows/pages.yml`:
 
 1. Runs on pushes to `main`, pull requests targeting `main`, and manual dispatch.
 2. Uses Python 3.12 to build the file catalog and static guide into `_site/`.
-3. Checks cached internet PDF checksums, source content, local links, deployment links, resource copies, and JavaScript syntax.
+3. Restores missing internet PDFs from their manifest URLs, verifies recorded checksums, and checks source content, local links, deployment links, resource copies, and JavaScript syntax.
 4. Uploads **only `_site/`** as a Pages artifact on `main`.
 5. Deploys that artifact with GitHub's Pages actions and the `github-pages` environment.
 
-Pull requests validate the build but do not deploy. Deployment uses the built-in `GITHUB_TOKEN` with `pages: write` and `id-token: write` only on the deploy job. No personal access token or custom secret is needed. The workflow does not download internet files during deployment; it uses the checked-in copies and verifies their manifest checksums.
+Pull requests validate the build but do not deploy. Deployment uses the built-in `GITHUB_TOKEN` with `pages: write` and `id-token: write` only on the deploy job. No personal access token or custom secret is needed. The build reuses checked-in PDFs and downloads only missing copies with `--ensure`. Every copy must match its recorded SHA-256; changed publisher files fail with an actionable message instead of silently updating provenance. Prefer committing resource copies to keep builds independent of publisher availability. `--check` remains the offline-only verification mode.
 
 ## One-time repository setup
 

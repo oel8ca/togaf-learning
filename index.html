@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An eight-week TOGAF Enterprise Architecture study desk: Foundation, Practitioner, local resources, and sourced Bosch EAM comparisons.">
-  <meta name="source-fingerprint" content="3f62295dd75f59031a5b83d0e7b547caaf7cb08493a83748aa8a40b9aa7015f9">
+  <meta name="source-fingerprint" content="85743500bcee081db07832fee98b2ffc3f0a02721ee7a9ecfa75d1063428f1a4">
   <title>TOGAF · Eight-week study desk</title>
   <link rel="stylesheet" href="guide.css">
   <script src="guide.js" defer></script>
@@ -1045,7 +1045,7 @@ node --check guide.js</code></pre>
 <p><a href="#start">Program home</a> · <a href="#coverage">Coverage</a> · <a href="#validation">Validation</a></p>
 <p><strong>Need the actual file?</strong> Open <a href="#files">All resource files</a> for a direct link to every PDF and every individual Word template. Template-folder links below also work on GitHub Pages through generated folder indexes.</p>
 <h2>Downloaded internet references</h2>
-<p>These public publisher PDFs were downloaded into <code>resources/internet/</code>. The <a href="resources/internet-sources.json">download manifest</a> records original/resolved URLs, retrieval timestamps, sizes, and SHA-256 checksums. Copies are included in the hosted site. Re-run <code>python3 scripts/download_resources.py</code> to refresh them deliberately; deployment verifies the saved copies without downloading again.</p>
+<p>These public publisher PDFs were downloaded into <code>resources/internet/</code>. The <a href="resources/internet-sources.json">download manifest</a> records original/resolved URLs, retrieval timestamps, sizes, and SHA-256 checksums. Copies are included in the hosted site. Re-run <code>python3 scripts/download_resources.py</code> to refresh them deliberately. Deployment uses <code>--ensure</code> to reuse verified copies and restore missing files only if the publisher download matches the recorded checksum; <code>--check</code> verifies existing files offline.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Study reference table"><table>
 <thead>
 <tr><th scope="col">Reference</th><th scope="col">Local copy</th><th scope="col">Publisher original</th></tr>
@@ -1872,11 +1872,11 @@ node --check guide.js</code></pre>
 <ol>
 <li>Runs on pushes to <code>main</code>, pull requests targeting <code>main</code>, and manual dispatch.</li>
 <li>Uses Python 3.12 to build the file catalog and static guide into <code>_site/</code>.</li>
-<li>Checks cached internet PDF checksums, source content, local links, deployment links, resource copies, and JavaScript syntax.</li>
+<li>Restores missing internet PDFs from their manifest URLs, verifies recorded checksums, and checks source content, local links, deployment links, resource copies, and JavaScript syntax.</li>
 <li>Uploads <strong>only <code>_site/</code></strong> as a Pages artifact on <code>main</code>.</li>
 <li>Deploys that artifact with GitHub&#x27;s Pages actions and the <code>github-pages</code> environment.</li>
 </ol>
-<p>Pull requests validate the build but do not deploy. Deployment uses the built-in <code>GITHUB_TOKEN</code> with <code>pages: write</code> and <code>id-token: write</code> only on the deploy job. No personal access token or custom secret is needed. The workflow does not download internet files during deployment; it uses the checked-in copies and verifies their manifest checksums.</p>
+<p>Pull requests validate the build but do not deploy. Deployment uses the built-in <code>GITHUB_TOKEN</code> with <code>pages: write</code> and <code>id-token: write</code> only on the deploy job. No personal access token or custom secret is needed. The build reuses checked-in PDFs and downloads only missing copies with <code>--ensure</code>. Every copy must match its recorded SHA-256; changed publisher files fail with an actionable message instead of silently updating provenance. Prefer committing resource copies to keep builds independent of publisher availability. <code>--check</code> remains the offline-only verification mode.</p>
 <h2>One-time repository setup</h2>
 <ol>
 <li>Add and commit the project files, including <code>.github/workflows/pages.yml</code>, scripts, guide assets, Markdown, images, and <code>resources/</code>. <code>_site/</code> and Python caches are ignored.</li>
