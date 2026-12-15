@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "title": "TOGAF Enterprise Architecture Foundation datasheet",
+      "url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_foundation.pdf",
+      "path": "internet/datasheet_togaf_ea_foundation.pdf",
+      "resolved_url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_foundation.pdf",
+      "downloaded_at": "2026-12-15T11:03:15.851555+00:00",
+      "sha256": "21037a8c9bb2d2d6a95ae3a47ed1227ff47b127d9d3d5022fb72d941b37dcb02",
+      "bytes": 142315
+    },
+    {
+      "title": "TOGAF Enterprise Architecture Practitioner datasheet",
+      "url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_practitioner.pdf",
+      "path": "internet/datasheet_togaf_ea_practitioner.pdf",
+      "resolved_url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_practitioner.pdf",
+      "downloaded_at": "2026-12-15T11:03:16.746124+00:00",
+      "sha256": "5c7811c6c47c5662ee998ecb017227b1f3ee31d434e0c9330c39abd8cf7629c3",
+      "bytes": 150714
+    },
+    {
+      "title": "TOGAF certification examinations summary",
+      "url": "https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf",
+      "path": "internet/togaf-exams.pdf",
+      "resolved_url": "https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf",
+      "downloaded_at": "2026-12-15T11:03:17.643922+00:00",
+      "sha256": "f5081f360de0516e1362f9537a2bd28b34d6dd36e43244d005b5732d5c27dec5",
+      "bytes": 143584
+    }
+  ]
+}
