@@ -4,6 +4,8 @@
 
 ## Start here
 
+**Daily tracking:** open [My study calendar](STUDY_CALENDAR.md) in the browser guide. Choose a start date to schedule all 56 daily sessions, filter **Due today / Overdue / To do / Completed**, and check off work either in the calendar or its weekly guide. Move individual due dates as needed. Your calendar is saved in this browser; export a weekly backup for restore or manual transfer to another device.
+
 **GitHub Pages:** the publishing workflow is configured for **https://oel8ca.github.io/togaf-learning/**. Follow [Publishing with GitHub Pages](PUBLISHING.md) to enable the repository setting and deploy. Pull requests run validation; pushes to `main` build and deploy the site.
 
 **Browser interface:** open [index.html](index.html) directly in a browser. It includes the weekly routes, resource library, coverage map, Bosch comparisons, exam guidance, and workbook. Checkboxes save on this browser/device when browser storage is available; use **Export progress** for a backup. Reading completion is separate from exam readiness. The Markdown files remain the editable source of truth.
@@ -36,10 +38,12 @@ Each week adds a small piece to one architecture case. **The ADM is iterative**:
 ## Your study desk
 
 - [Resource library](RESOURCE_LIBRARY.md): exact filenames, PDF entry points, templates, and Learning Studies.
+- [My study calendar](STUDY_CALENDAR.md): dated route, daily to-do/done lists, completion history, rescheduling, and backup instructions.
 - [All resource files](RESOURCE_FILES.md): individual download links for every PDF and Word template, including downloaded internet references.
 - [Coverage matrix](COVERAGE_MATRIX.md): every supplied Foundation and Practitioner teaching unit mapped into the eight weeks.
 - [Bosch comparison register](BOSCH_COMPARISON.md): retrieved EAM evidence, version dates, and explicitly unverified claims.
 - [Exam readiness](EXAM_READINESS.md): practice formats, score targets, scenario technique, and separate readiness gates.
+- [Exam focus and research](EXAM_STRATEGY.md): official Foundation weighting, sourced forum/trainer advice, and targeted review for each week. ADM, Concepts, and Techniques together account for **70% of the published Foundation plan**; Practitioner topic percentages are not published in the retrieved plan.
 - [Study workbook](STUDY_WORKBOOK.md): running case, reusable tables, error log, and results.
 - [Validation record](VALIDATION.md): what was checked, corrections made, and remaining validation limits.
 
@@ -62,7 +66,7 @@ python3 scripts/check_guide.py
 node --check guide.js
 ```
 
-The build uses Python's standard library and local assets; no install or web service is needed. It renders the supported Markdown subset used by this handbook, not arbitrary Markdown. The browser's **Print this page** action prints the selected section. Exported progress is a browser backup, not a replacement for the editable workbook. The interface contains no account or cross-device sync.
+The build uses Python's standard library and local assets; no install or web service is needed. It renders the supported Markdown subset used by this handbook, not arbitrary Markdown. The browser's **Print this page** action prints the selected section. Version 2 progress exports include dates, checkmarks, and completion timestamps; version 1 checkbox exports can still be imported. Exported progress is a browser backup, not a replacement for the editable workbook. The interface contains no account or automatic cross-device sync.
 
 For a complete hosted artifact including resource-folder indexes, run `python3 scripts/build_pages.py` and `python3 scripts/check_pages.py`. The [publishing guide](PUBLISHING.md) covers setup, preview, deployment, and refreshing internet PDFs. Existing resources are included in the deployed artifact, with their original licensing/use conditions retained.
 

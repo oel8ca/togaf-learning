@@ -13,8 +13,15 @@ These public publisher PDFs were downloaded into `resources/internet/`. The [dow
 | EA Foundation certification datasheet | [Download PDF](resources/internet/datasheet_togaf_ea_foundation.pdf) | [Publisher PDF](https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_foundation.pdf) |
 | EA Practitioner certification datasheet | [Download PDF](resources/internet/datasheet_togaf_ea_practitioner.pdf) | [Publisher PDF](https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_practitioner.pdf) |
 | TOGAF examinations summary | [Download PDF](resources/internet/togaf-exams.pdf) | [Publisher PDF](https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf) |
+| Candidate advice, v1.31 January 2024 | [Download PDF](resources/internet/Pearson_VUE_Advice_Sheet.pdf) | [Publisher PDF](https://certification.opengroup.org/docs/Pearson_VUE_Advice_Sheet.pdf) |
 
 The certification portfolio page provided these direct download URLs. The examination summary's EA Part 1 and Part 2 sections confirm formats, timings, pass marks, and reference rules; see [exam readiness](EXAM_READINESS.md). These are downloaded snapshots, so confirm booking conditions with the publisher/provider when scheduling. Bosch Docupedia pages remain authenticated source links rather than public file copies.
+
+## Exam emphasis and preparation research
+
+Use [Exam focus and research](EXAM_STRATEGY.md) for a linked priority table, weekly focus drills, and evidence levels. The [official portfolio FAQ](https://www.opengroup.org/certifications/togaf-portfolio-faq) publishes Foundation question counts: **14 ADM, 8 Concepts, 6 Techniques, 5 Content, 4 Applying, 3 Governance**. It lists Practitioner areas without assigning percentages. [X2202](https://publications.opengroup.org/x2202) is the authoritative learning-outcome document; its PDF download requires a publisher login and was not downloaded in this review.
+
+Additional reading: [Conexiam trainer preparation techniques](https://conexiam.com/how-to-pass-the-togaf-certification-test/), [legacy CertForums self-study discussion](https://www.certforums.com/threads/togaf-self-study.50955/), and [legacy CertForums material-density discussion](https://www.certforums.com/threads/togaf.35646/). These are web pages, not downloadable course files. Original summaries, dates, source limits, and adoption decisions are saved in [local research notes](resources/research/exam-preparation-source-notes.md). Older forum advice is not used to invent current exam weights or pass guarantees.
 
 ## Source order and reading conventions
 

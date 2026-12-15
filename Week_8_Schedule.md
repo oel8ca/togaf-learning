@@ -34,6 +34,12 @@ Use **F6; P5, P6, P7; PH; LS; Q2/A2** through the [library](RESOURCE_LIBRARY.md)
 4. Can a change require revisiting earlier ADM phases? Why?
 5. What evidence demonstrates business benefit after implementation?
 
+### Exam-priority review — all eight Practitioner areas, no invented weights
+
+The [official Practitioner exam-plan FAQ](https://www.opengroup.org/certifications/togaf-portfolio-faq) names eight areas but assigns **no per-area percentages** and allows cross-area questions. In existing Day 4/6 review time, use the Week 8 drill in [Exam focus and research](EXAM_STRATEGY.md): explain context, stakeholders, A, B/C/D, E/F/G, H, requirements, and supporting techniques before looking at answer choices. Then annotate each rehearsal scenario with the actual task, approved work, changed circumstances, constraints, decision rights, and why best outranks second-best.
+
+Try a nine-minute-per-scenario first pass with an 18-minute reserve inside 90 minutes; this is a study pacing experiment. Practice contents/page navigation as well as available PDF search, without assuming the exam viewer matches your local software. Maintain the original Foundation review and the fresh-material requirement: the local Part 2 set is still a rehearsal. **Direct references:** [P5 G](resources/Course_Slides/TOGAF-EA-Practitioner-M5.pptx.pdf#page=43), [P6 H](resources/Course_Slides/TOGAF-EA-Practitioner-M6.pptx.pdf), [P7 requirements](resources/Course_Slides/TOGAF-EA-Practitioner-M7.pptx.pdf), [G186 governance via contents](resources/TOGAF-EA-BoK/TOGAF-EA-BoK-Set-Distr2.pdf#page=6), [trainer reasoning tips](https://conexiam.com/how-to-pass-the-togaf-certification-test/).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

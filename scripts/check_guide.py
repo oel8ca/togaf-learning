@@ -16,6 +16,7 @@ class GuideParser(HTMLParser):
         self.ids: list[str] = []
         self.links: list[str] = []
         self.tasks: list[str] = []
+        self.daily_tasks: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
@@ -26,6 +27,8 @@ class GuideParser(HTMLParser):
                 self.links.append(values[attribute])
         if values.get("data-task"):
             self.tasks.append(values["data-task"])
+        if values.get("data-study-day"):
+            self.daily_tasks.append(values["data-task"])
 
 
 def check() -> None:
@@ -77,6 +80,8 @@ def check() -> None:
             errors.append(f"Coverage matrix missing {unit}")
     if len(parser.tasks) < 100:
         errors.append("Unexpectedly few rendered study checkboxes")
+    if len(parser.daily_tasks) != 56 or len(set(parser.daily_tasks)) != 56:
+        errors.append("Calendar must contain exactly 56 unique daily sessions")
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"PASS: {len(PAGES)} source pages, {len(links)} local/external references inspected, "

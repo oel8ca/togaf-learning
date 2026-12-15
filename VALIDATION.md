@@ -57,6 +57,24 @@ After each week, update learner results and errors in the workbook. Change the p
 
 ## Automated checks
 
+### Dated study calendar update
+
+- Added a default calendar route with start-date scheduling, 56 daily-session positions, to-do/today/overdue/completed filters, week filters, next-unfinished link, completion timestamps, and per-session rescheduling/reset.
+- Preserved existing source task IDs. Daily-session metadata connects the calendar to the original weekly checkboxes, while extra checklists remain separate from the 56-session progress denominator.
+- Kept the original browser storage key and added validated version 2 progress backups with backward-compatible version 1 import. Same-origin tabs refresh saved state; local dates avoid UTC date shifts across time zones.
+- Documented static Pages behavior, browser-only persistence, storage failure fallback, manual cross-device export/import, completion-versus-readiness distinction, and the absence of automatic reminders/cloud sync.
+- Browser verification passed for all 56 sessions, start/today scheduling, calendar-to-guide and guide-to-calendar updates, completion timestamps, overdue/status/week filters, per-task rescheduling/reset, DST/leap-day date arithmetic, reload persistence, v1 migration, v2 backup round-trip, invalid-backup rejection, same-origin tab refresh, and blocked-storage operation. Desktop/mobile screenshots were inspected; 320/390 px layouts and print visibility passed without JavaScript errors.
+
+### Internet preparation research update · 2026-12-15
+
+- Retrieved the Open Group portfolio FAQ's actual OGEA-101 exam plan: Concepts 8, ADM 14, Techniques 6, Applying 4, Governance 3, Content 5 (40 total). Added explicit official percentages and weighted review distributions; no subphase frequencies were inferred.
+- Retrieved the OGEA-102 topic-area list from the same FAQ. It lists eight areas and permits cross-area questions, without per-topic weights. The program retains all P1–P8 areas.
+- Read Conexiam's trainer exam-preparation article and two legacy CertForums discussions. Kept evidence levels, dates, commercial context, and limits explicit. Reddit requests were blocked/challenged and no unread pass reports were used as evidence. Current candidate consensus was not established.
+- Added `EXAM_STRATEGY.md`, linked topic resources and eight week-specific exam-priority review blocks. Activities fit existing review time; the 75-hour schedule and original daily checkbox identities remain intact.
+- Downloaded and text-inspected the public candidate advice PDF (v1.31, January 2024, 15 pages), recorded its provenance/checksum, and linked it in Weeks 7 and the library. X2202's listing was retrieved but its PDF requires login; no cached copy or full-syllabus review is claimed.
+- Saved original research summaries with source URLs and access limits in `resources/research/exam-preparation-source-notes.md`. Live web pages remain source links; the publicly downloadable advice file is cached under `resources/internet/`.
+- Verification passed: four cached PDF checksums; 18 generated source sections; 766 reference occurrences; 484 deployed local HTML links; unchanged 119 task IDs; JavaScript syntax; and hosted Chromium navigation, local PDF/Word responses, resource indexes, persisted progress, and narrow-screen layout. These replace the earlier build counts for the latest artifact.
+
 Run `python3 scripts/build_guide.py` after Markdown edits, then `python3 scripts/check_guide.py` and `node --check guide.js`. The checker verifies local Markdown links and PDF page bounds recorded in the library, weekly route structure, generated interface freshness, key coverage markers, and unique interface IDs. It does not authenticate Bosch links or certify semantic completeness.
 
 For browser verification: open `index.html`, navigate all eight weeks and handbook pages, toggle a task, reload, filter navigation, export/import a progress backup, and print a selected page. Browser storage may be disabled or cleared; the interface reports failures and provides export/import. Automated syntax/content checks do not replace a real browser interaction check.

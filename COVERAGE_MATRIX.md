@@ -4,6 +4,12 @@
 
 This matrix maps the **supplied teaching units and topic numbers** into the program. It is a courseware-based coverage check, not a claim of independent line-by-line validation against a newly downloaded current certification syllabus. Check current conformance requirements before booking. “Covered” means assigned with an activity; mastery still needs evidence.
 
+## Official weighting overlay
+
+The [Open Group exam-plan FAQ](https://www.opengroup.org/certifications/togaf-portfolio-faq), retrieved 2026-12-15, allocates Foundation questions as **Concepts 8, ADM 14, Techniques 6, Applying ADM 4, Governance 3, Content 5**. Definitions are studied across those categories rather than assigned an extra question count. See [Exam focus and research](EXAM_STRATEGY.md) for percentages and direct topic references. All eight weeks now include an exam-priority review block within the existing hours.
+
+For Practitioner, the FAQ's eight named areas align to P1–P8, but cross-topic scenarios are allowed and no topic percentages are supplied. This overlay improves review allocation; it does not replace the complete coverage matrix below.
+
 ## Foundation
 
 | Unit | Assigned coverage | Main week(s) | Evidence to produce |

@@ -34,6 +34,12 @@ Read **F3, F4, F7; P2, P3; P8 §8.2; PH §1.2; LS** via the [library](RESOURCE_L
 4. What makes an objective measurable and time-bound?
 5. How do you handle conflicting stakeholder concerns?
 
+### Exam-priority review — requested decision, stakeholders, and Phase A
+
+**Official emphasis:** ADM is **35%** and Architecture Content is **12.5%** of Foundation. Phase A and stakeholders are also named Practitioner areas, without published per-area percentages. Inside Day 6, use the Week 2 drill in [Exam focus and research](EXAM_STRATEGY.md): identify the requested decision before rereading the whole scenario, distinguish the work-request/vision/work-statement/contract, and explain two views for different concerns. Use phase identification as a hypothesis, then check every relevant constraint and stakeholder.
+
+**Direct references:** [F3 Phase A](resources/Course_Slides/TOGAF-EA-Foundation-M3.pptx.pdf#page=35), [P2 stakeholders](resources/Course_Slides/TOGAF-EA-Practitioner-M2.pptx.pdf), [P3 Phase A](resources/Course_Slides/TOGAF-EA-Practitioner-M3.pptx.pdf), [trainer question-first advice](https://conexiam.com/how-to-pass-the-togaf-certification-test/).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

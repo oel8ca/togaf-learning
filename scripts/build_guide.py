@@ -9,6 +9,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [
+    ("STUDY_CALENDAR.md", "calendar", "My study calendar", "Today, to do & completed"),
     ("README.md", "start", "Start here", "Program overview"),
     *[(f"Week_{i}_Schedule.md", f"week-{i}", f"Week {i}", title) for i, title in enumerate([
         "Concepts & governance", "A · Architecture Vision", "B · Business Architecture",
@@ -21,6 +22,7 @@ PAGES = [
     ("COVERAGE_MATRIX.md", "coverage", "Coverage map", "Foundation + Practitioner"),
     ("BOSCH_COMPARISON.md", "bosch", "Bosch comparisons", "Evidence & applied examples"),
     ("EXAM_READINESS.md", "exams", "Exam readiness", "Separate gates for both tracks"),
+    ("EXAM_STRATEGY.md", "strategy", "Exam focus & tips", "Official weights & research"),
     ("STUDY_WORKBOOK.md", "workbook", "Study workbook", "Case, errors & results"),
     ("VALIDATION.md", "validation", "Validation record", "Sources & maintenance"),
     ("PUBLISHING.md", "publishing", "Publishing guide", "GitHub Pages & local preview"),
@@ -74,6 +76,8 @@ def render(source: str, route: str) -> str:
             i += 1
             continue
         if line.startswith("<!--"):
+            if line == "<!-- study-calendar -->":
+                out.append(calendar_interface())
             i += 1
             continue
         if line.startswith("```"):
@@ -123,7 +127,9 @@ def render(source: str, route: str) -> str:
             tasks[digest] = tasks.get(digest, 0) + 1
             task_id = f"{route}-{digest}-{tasks[digest]}"
             checked = " checked" if task[1].lower() == "x" else ""
-            out.append(f'<label class="task" for="{task_id}"><input type="checkbox" id="{task_id}" data-task="{task_id}"{checked}><span>{inline(task[2])}</span></label>')
+            day = re.match(r"\*\*Day ([1-7])", task[2]) if not legacy and route.startswith("week-") else None
+            schedule = f' data-study-day="{day[1]}"' if day else ""
+            out.append(f'<label class="task" for="{task_id}"><input type="checkbox" id="{task_id}" data-task="{task_id}"{schedule}{checked}><span>{inline(task[2])}</span></label>')
             i += 1
             continue
         bullet = re.match(r"^(?:[-*]|\d+\.)\s+(.+)", line)
@@ -151,6 +157,34 @@ def render(source: str, route: str) -> str:
     return "\n".join(out)
 
 
+def calendar_interface() -> str:
+    return '''<section class="calendar-desk" aria-label="Personal study planner">
+<form id="schedule-form" class="schedule-form">
+<label for="start-date">Program start date<input id="start-date" type="date" min="2000-01-01" max="2099-11-06" required></label>
+<button type="submit">Save start date</button><button type="button" id="start-today">Start today</button>
+</form>
+<p id="schedule-status" role="status">Choose a start date to assign dates to all eight weeks.</p>
+<div class="calendar-counts" aria-label="Daily session summary">
+<div><strong id="count-done">0</strong><span>Completed</span></div>
+<div><strong id="count-todo">56</strong><span>To do</span></div>
+<div><strong id="count-overdue">0</strong><span>Overdue</span></div>
+<div><strong id="count-today">0</strong><span>Due today</span></div>
+</div>
+<p id="next-session" class="next-session"></p>
+<h2>Your eight-week calendar</h2>
+<p class="calendar-key">Each row is a study week, starting on your chosen weekday. Select a day to see its task. Day 7 is rest/catch-up; check it after resting or reviewing your backlog. A moved task stays in its original study-week position and shows its new due date.</p>
+<div id="calendar-grid" class="calendar-grid" aria-label="Study weeks and daily sessions"></div>
+<h2>Daily task list</h2>
+<div class="task-filters">
+<label for="task-filter">Show<select id="task-filter"><option value="todo">To do</option><option value="today">Due today</option><option value="overdue">Overdue</option><option value="done">Completed</option><option value="all">All sessions</option></select></label>
+<label for="week-filter">Study week<select id="week-filter"><option value="all">All eight weeks</option>''' + ''.join(f'<option value="{i}">Week {i}</option>' for i in range(1, 9)) + '''</select></label>
+<button id="clear-task-filters" type="button">Show all sessions</button>
+</div>
+<p id="task-list-status" class="task-list-status" role="status"></p>
+<div id="daily-task-list"></div>
+</section>'''
+
+
 def build() -> str:
     nav: list[str] = []
     articles: list[str] = []
@@ -159,7 +193,7 @@ def build() -> str:
         week = route.startswith("week-")
         icon = route.split("-")[-1].zfill(2) if week else "↗"
         nav.append(f'<a class="nav-link" href="#{route}" data-route="{route}"><span class="nav-number">{icon}</span><span>{escape(label)}<small>{escape(subtitle)}</small></span><span class="nav-state" aria-hidden="true"></span></a>')
-        hidden = "" if route == "start" else " hidden"
+        hidden = "" if route == "calendar" else " hidden"
         week_attribute = f' data-week="{route}"' if week else ""
         articles.append(f'<article id="{route}" class="document"{week_attribute}{hidden} aria-label="{escape(label)}"><div class="source-line">STUDY HANDBOOK / {escape(label.upper())}<a href="{name}">Open Markdown source ↗</a></div>{content}</article>')
     fingerprint = hashlib.sha256("".join((ROOT / p[0]).read_text() for p in PAGES).encode()).hexdigest()
@@ -192,7 +226,7 @@ def build() -> str:
       <div class="phase-track">{''.join(f'<a href="#week-{i}"><small>W{i}</small><strong>{phase}</strong></a>' for i, phase in enumerate(['Prelim.', 'A', 'B', 'C', 'D', 'E', 'F', 'G + H'], 1))}</div>
       <div class="requirements-thread"><span>↔</span> REQUIREMENTS MANAGEMENT · CONTINUOUS, ITERATIVE, CROSS-DOMAIN <span>↔</span></div>
     </section>
-    <div class="study-toolbar"><div><label for="program-progress">Weekly activities</label><progress id="program-progress" max="100" value="0"></progress><span id="progress-label">0 completed</span></div><div class="toolbar-actions"><button id="export-progress" type="button">Export progress</button><label class="file-button" for="import-progress">Import progress<input id="import-progress" type="file" accept="application/json,.json"></label><button id="print-page" type="button">Print this page</button></div></div>
+    <div class="study-toolbar"><div><a href="#calendar">My calendar</a><label for="program-progress">Daily sessions</label><progress id="program-progress" max="100" value="0"></progress><span id="progress-label">0 completed</span></div><div class="toolbar-actions"><button id="export-progress" type="button">Export progress</button><label class="file-button" for="import-progress">Import progress<input id="import-progress" type="file" accept="application/json,.json"></label><button id="print-page" type="button">Print this page</button></div></div>
     <p id="storage-status" class="storage-status" role="status">Progress stays in this browser when storage is available. Export a backup. Completion is not an exam score.</p>
     <noscript><p class="notice">JavaScript is disabled. Read the Markdown <a href="README.md">program home</a> and weekly files, or enable JavaScript for section navigation and saved progress.</p></noscript>
     {''.join(articles)}

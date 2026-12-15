@@ -34,6 +34,12 @@ Use **F3, F4; P5 §§5.6–5.10; LS; Q1/A1** through the [library](RESOURCE_LIBR
 4. What does rollback planning protect?
 5. Which document describes the migration work, and which depicts architecture evolution?
 
+### Exam-priority review — use the official Foundation distribution
+
+During the existing Day 6 marking/remediation time, record category and confidence for every diagnostic answer, including correct guesses. For a subsequent **fresh 40-question mixed review**, use **14 ADM, 8 Concepts, 6 Techniques, 5 Content, 4 Applying, 3 Governance**—the [official exam-plan distribution](https://www.opengroup.org/certifications/togaf-portfolio-faq). This is a question-selection specification, not a newly supplied official paper. Use the paired 20-question A/B allocations in [Exam focus and research](EXAM_STRATEGY.md) if splitting review across Weeks 7–8.
+
+Practice a 40-minute first pass and 20-minute review within the 60-minute base time, flagging uncertain questions instead of stalling. Adjust to your results and approved allowance. Prioritize the weakest two categories rather than only rereading favored ADM phases. Confirm booking details early: [cached candidate advice, v1.31 January 2024](resources/internet/Pearson_VUE_Advice_Sheet.pdf), [current provider guidance](https://www.pearsonvue.com/us/en/theopengroup.html), [Foundation datasheet](resources/internet/datasheet_togaf_ea_foundation.pdf). The cached advice is a snapshot, not a replacement for current instructions.
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

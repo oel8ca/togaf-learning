@@ -34,6 +34,12 @@ Use **F3, F7; P4, P7; P8 §§8.10, 8.15–8.18; PH; LS** from the [library](RESO
 4. How is a taxonomy different from a metamodel?
 5. What proves an application/data change addresses a business gap?
 
+### Exam-priority review — content distinctions and requirements impact
+
+**Official emphasis:** Architecture Content is **5/40 (12.5%)** of Foundation; Requirements Management is a named Practitioner area and part of ADM learning. No separate current-exam frequency was verified for individual definitions. Inside Day 6, use the Week 4 drill in [Exam focus and research](EXAM_STRATEGY.md): classify twelve original examples, then trace one changed requirement through all affected domains and implementation evidence. Practice locating a decisive reference rather than searching for an entire scenario answer. Use B2's connections as an example, then explain the generic TOGAF relationship.
+
+**Direct references:** [F7 Architecture Content](resources/Course_Slides/TOGAF-EA-Foundation-M7.pptx.pdf), [P7 Requirements Management](resources/Course_Slides/TOGAF-EA-Practitioner-M7.pptx.pdf), [PH requirements steps](resources/TOGAF-EA-Practitioner-Course-Handout-v1.0.pdf#page=19), [PH repository](resources/TOGAF-EA-Practitioner-Course-Handout-v1.0.pdf#page=22).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

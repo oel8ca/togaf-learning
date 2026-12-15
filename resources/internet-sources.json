@@ -5,7 +5,7 @@
       "url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_foundation.pdf",
       "path": "internet/datasheet_togaf_ea_foundation.pdf",
       "resolved_url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_foundation.pdf",
-      "downloaded_at": "2026-12-15T11:03:15.851555+00:00",
+      "downloaded_at": "2026-12-15T12:30:11.708665+00:00",
       "sha256": "21037a8c9bb2d2d6a95ae3a47ed1227ff47b127d9d3d5022fb72d941b37dcb02",
       "bytes": 142315
     },
@@ -14,7 +14,7 @@
       "url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_practitioner.pdf",
       "path": "internet/datasheet_togaf_ea_practitioner.pdf",
       "resolved_url": "https://certification.opengroup.org/docs/datasheets/datasheet_togaf_ea_practitioner.pdf",
-      "downloaded_at": "2026-12-15T11:03:16.746124+00:00",
+      "downloaded_at": "2026-12-15T12:30:12.660959+00:00",
       "sha256": "5c7811c6c47c5662ee998ecb017227b1f3ee31d434e0c9330c39abd8cf7629c3",
       "bytes": 150714
     },
@@ -23,9 +23,18 @@
       "url": "https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf",
       "path": "internet/togaf-exams.pdf",
       "resolved_url": "https://certification.opengroup.org/docs/datasheets/togaf-exams.pdf",
-      "downloaded_at": "2026-12-15T11:03:17.643922+00:00",
+      "downloaded_at": "2026-12-15T12:30:13.547225+00:00",
       "sha256": "f5081f360de0516e1362f9537a2bd28b34d6dd36e43244d005b5732d5c27dec5",
       "bytes": 143584
+    },
+    {
+      "title": "The Open Group advice for candidates taking a Pearson VUE examination",
+      "url": "https://certification.opengroup.org/docs/Pearson_VUE_Advice_Sheet.pdf",
+      "path": "internet/Pearson_VUE_Advice_Sheet.pdf",
+      "resolved_url": "https://certification.opengroup.org/docs/Pearson_VUE_Advice_Sheet.pdf",
+      "downloaded_at": "2026-12-15T12:30:14.732892+00:00",
+      "sha256": "947ea4e394eae648a09fbacc05fd84f697bca861129e7f8457aea3cb7dfdf61e",
+      "bytes": 1129696
     }
   ]
 }

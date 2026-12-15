@@ -34,6 +34,12 @@ Use **F3, F4; P1, P4; P8 §8.19; LS** via the [library](RESOURCE_LIBRARY.md). Re
 4. What evidence supports a standards exception?
 5. How do you know a technology gap is worth closing?
 
+### Exam-priority review — risk is cross-cutting
+
+**Official emphasis:** Techniques is **15%** and ADM is **35%** of Foundation; the official plan does not publish a security-specific quota. Practitioner scenarios may cross topic areas. Within Day 6, use the Week 5 drill in [Exam focus and research](EXAM_STRATEGY.md): distinguish appetite/initial/mitigated/residual risk and trace one concern through B/C/D and onward into E/F/G. Explain why a product name or training-only response cannot substitute for addressing the stated architecture risk. Revisit one Concepts error and one Techniques error.
+
+**Direct references:** [P4 B/C/D security](resources/Course_Slides/TOGAF-EA-Practitioner-M4.pptx.pdf#page=12), [P5 E/F/G security](resources/Course_Slides/TOGAF-EA-Practitioner-M5.pptx.pdf#page=4), [G152 contents](resources/TOGAF-EA-BoK/TOGAF-EA-BoK-Set-Distr2.pdf#page=410), [F4 risk](resources/Course_Slides/TOGAF-EA-Foundation-M4.pptx.pdf#page=37).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

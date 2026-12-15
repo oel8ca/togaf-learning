@@ -34,6 +34,12 @@ Use **F3, F5; P1, P5; P8; LS** via the [library](RESOURCE_LIBRARY.md). **G186 ch
 4. How do strategic/segment/capability levels differ from B/C/D domains?
 5. When should iteration revisit earlier decisions?
 
+### Exam-priority review — E/F distinctions and applying the ADM
+
+**Official emphasis:** Applying the ADM is **4/40 (10%)**, alongside the larger **35% ADM** category. Do not lose these points by assuming the phase diagram alone covers iteration, partitioning, levels, purposes, or digital context. In Day 6, use the Week 6 drill in [Exam focus and research](EXAM_STRATEGY.md): sort gaps/packages/transitions/roadmap/plan commitments and explain E versus F. Contrast purpose, level, domain, and abstraction using one plant-change example. Start cumulative review of the full ADM and remaining Foundation categories.
+
+**Direct references:** [F5 Applying the ADM](resources/Course_Slides/TOGAF-EA-Foundation-M5.pptx.pdf), [F3 E/F](resources/Course_Slides/TOGAF-EA-Foundation-M3.pptx.pdf#page=51), [P5 work packages and transitions](resources/Course_Slides/TOGAF-EA-Practitioner-M5.pptx.pdf#page=14), [G186 roadmap chapter via contents](resources/TOGAF-EA-BoK/TOGAF-EA-BoK-Set-Distr2.pdf#page=6).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

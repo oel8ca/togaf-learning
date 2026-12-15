@@ -2,7 +2,7 @@
 
 [Program home](README.md) · [Exam readiness](EXAM_READINESS.md) · [Coverage](COVERAGE_MATRIX.md)
 
-Copy the tables below into your own notes or edit this file. Browser checkboxes track reading/activity completion locally; substantive notes and score evidence belong here. The browser interface's generic exit checklists are reminders, not official results.
+Copy the tables below into your own notes or edit this file. Use [My study calendar](STUDY_CALENDAR.md) to date, complete, filter, and reschedule daily sessions on GitHub Pages. It saves locally in your browser and includes those settings in progress exports. Substantive notes and score evidence belong here. The browser interface's generic exit checklists are reminders, not official results.
 
 ## One running case — fictional multi-plant service-parts modernization
 
@@ -80,6 +80,27 @@ Read instructions and both case-study parts. This program assigns 12 distinct si
 For each situation, record your initial approach, cited source, stakeholder/value/risk rationale, feedback, and revised approach. Self-review is useful practice but is not trainer sign-off.
 
 ## Exam practice results
+
+### Foundation category diagnostic
+
+Record counts for your actual practice set; its distribution may differ from the official plan. Count each question once by its main category and mark secondary concepts separately. Correct guesses still need review. The weight column comes from the [official plan](https://www.opengroup.org/certifications/togaf-portfolio-faq); it is not your personal score allocation.
+
+| Category | Official questions /40 | Attempted / correct | Confident correct / guessed correct | Main misconception | Source and delayed retest |
+| --- | --- | --- | --- | --- | --- |
+| ADM | 14 | — | — | — | — |
+| Concepts | 8 | — | — | — | — |
+| Techniques | 6 | — | — | — | — |
+| Content | 5 | — | — | — | — |
+| Applying ADM | 4 | — | — | — | — |
+| Governance | 3 | — | — | — | — |
+
+For a fresh paired revision set use [drills A/B in Exam focus](EXAM_STRATEGY.md). Reallocate remediation to the weakest categories, without dropping lower-weight topics.
+
+### Practitioner reasoning review
+
+For each original/practice scenario record: requested task; approved work; changed circumstances; constraints; stakeholder concerns/decision rights; relevant ADM work; missing information; selected answer; best-versus-second-best difference; BoK reference; lookup time; and what would change your recommendation. Check coverage across all eight P1–P8 areas instead of claiming unofficial weights.
+
+### Timed results
 
 | Date | Track / source and version | First attempt / seen / repeated | Time / conditions | Score /40 | Weak areas | Remediation and independent confirmation |
 | --- | --- | --- | --- | --- | --- | --- |

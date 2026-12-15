@@ -38,6 +38,12 @@ Use the actual PDF links in the [resource library](RESOURCE_LIBRARY.md): **F0, F
 4. How does a principle differ from a project requirement?
 5. Who supplies decision evidence, who approves, and who governs the process?
 
+### Exam-priority review — Concepts and the ADM
+
+**Official emphasis:** Concepts is **8/40 (20%)** and ADM is **14/40 (35%)** of Foundation; governance still needs its own review. Within the existing Day 6 time, spend 20–30 minutes on the Week 1 confused-pair drill in [Exam focus and research](EXAM_STRATEGY.md), then give a five-minute explain-back using the plant case and Bosch B1. Revisit these cards each week. Trainer advice emphasizes precise TOGAF terminology; older forum comments support breaking dense reading into examples, not any current exam-frequency claim.
+
+**Direct references:** [F1 Concepts](resources/Course_Slides/TOGAF-EA-Foundation-M1.pptx.pdf), [FH definitions](resources/TOGAF-EA-Foundation-Course-Handout-v1.0.pdf#page=7), [official exam-plan FAQ](https://www.opengroup.org/certifications/togaf-portfolio-faq), [trainer preparation tips](https://conexiam.com/how-to-pass-the-togaf-certification-test/).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

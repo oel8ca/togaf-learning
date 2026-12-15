@@ -60,7 +60,9 @@ Web pages used as live reference/navigation links remain web links. They are not
 
 ## Progress and updates
 
-Progress stays in each visitor's browser, not in GitHub. Export progress before changing browser/device or moving from `file://` to the hosted site: those locations have separate browser storage. Import the backup on the published site to restore the matching task IDs.
+The [study calendar](STUDY_CALENDAR.md) is the default landing page. It tracks 56 daily sessions with start date, per-session due-date overrides, completion timestamps, and to-do/today/overdue/completed filters. Daily checkboxes in the weekly guides and calendar stay aligned. Extra checklists remain saved but are excluded from the daily completion total.
+
+Progress stays in each visitor's browser, not in GitHub. Export progress before changing browser/device or moving from `file://` to the hosted site: those locations have separate browser storage. Import the backup on the published site to restore matching task IDs and dates. Version 2 backups include the calendar; version 1 checkbox backups are accepted and can have a start date added afterwards. Import replaces rather than merges progress. Same-site tabs refresh from browser storage events, but there is no automatic cloud/device synchronization or reminder service. GitHub Pages requires no new secret, service, or deployment action for this local-first calendar.
 
 For deployment problems, inspect the failing Actions step. Missing local files fail the build before upload. A Pages configuration error normally means the repository's Pages source must be set to GitHub Actions. If you rename the default publishing branch, update all `main` trigger/condition references in the workflow.
 

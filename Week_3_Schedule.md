@@ -34,6 +34,12 @@ Read **F3, F4; P4; P8 §§8.11–8.12; LS** in the [library](RESOURCE_LIBRARY.md
 4. What must a gap analysis contribute to later roadmap planning?
 5. Why validate changes with stakeholders before choosing a package?
 
+### Exam-priority review — shared domain steps and business gaps
+
+**Official emphasis:** ADM (**35%**) and Techniques (**15%**) justify repeated work on objectives, shared B/C/D steps, and gap analysis. These are category weights, not a Phase B question quota. In Day 6, apply the Week 3 drill in [Exam focus and research](EXAM_STRATEGY.md): compare a model-only response with an approach that uses models to establish business changes, value, cost, and stakeholder approval. Explain what makes the best answer more complete than the second-best; keep the Bosch B2 comparison grounded in application-purpose and dependency evidence.
+
+**Direct references:** [P4 common B/C/D steps](resources/Course_Slides/TOGAF-EA-Practitioner-M4.pptx.pdf#page=4), [F4 gap analysis](resources/Course_Slides/TOGAF-EA-Foundation-M4.pptx.pdf#page=26), [P8 business modeling](resources/Course_Slides/TOGAF-EA-Practitioner-M8.pptx.pdf#page=38), [official topic plan](https://www.opengroup.org/certifications/togaf-portfolio-faq).
+
 <!-- legacy-notes -->
 
 ## Supplementary notes and previously selected practice

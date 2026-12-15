@@ -42,6 +42,8 @@ Therefore, the Week 8 local paper is a **rehearsal/retention check**, even if yo
 
 ## Foundation technique
 
+**Plan revision by the published categories:** 14/40 ADM, 8 Concepts, 6 Techniques, 5 Content, 4 Applying the ADM, and 3 Governance. The [official plan and linked focus drills](EXAM_STRATEGY.md) explain the weighting and source. Classify diagnostic errors by these six categories; retain coverage of every category and cross-cutting definitions.
+
 1. Read the question precisely: identify the requested definition, phase objective, output, or relationship.
 2. Distinguish commonly confused pairs: view/viewpoint; capability/process; ABB/SBB; artifact/deliverable; Architecture Roadmap/Implementation and Migration Plan; continuum/repository.
 3. Answer from TOGAF terminology, rather than your employer's tooling or role labels.
@@ -51,6 +53,8 @@ Therefore, the Week 8 local paper is a **rehearsal/retention check**, even if yo
 Weekly 20-question drills are **self-authored retrieval activities**, made from the objectives and checked against sources. They are not additional official exam banks. Use the weekly prompts as seeds; vary the wording and examples. Retest previous errors after a delay rather than immediately recognizing the same answer.
 
 ## Practitioner scenario method
+
+The official FAQ lists eight Practitioner topic areas and allows questions across areas; it does not allocate percentages. Use [the research-backed practice menu](EXAM_STRATEGY.md) for cross-topic ranking and lookup drills. Trainer advice to locate likely ADM work is useful, but a phase label alone cannot replace reading the full task, constraints, and scenario.
 
 1. **Locate the situation:** what has already been approved, what is happening now, and what decision is requested? Do not restart completed work without a reason.
 2. **Extract the constraints:** sponsor direction, stakeholder concerns, business outcomes, risk appetite, time, cost, current architecture, and dependencies.
